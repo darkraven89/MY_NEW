@@ -1,1 +1,14 @@
-
+{
+  "name": "Ubuntu Desktop",
+  "image": "mcr.microsoft.com/vscode/devcontainers/javascript-node:0-16",
+  "features": {
+    "ghcr.io/devcontainers/features/desktop:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.vscode-desktop"
+      ]
+    }
+  }
+}
